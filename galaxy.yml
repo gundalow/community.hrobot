@@ -3,7 +3,7 @@
 # GNU General Public License v3.0+ (see LICENSES/GPL-3.0-or-later.txt or https://www.gnu.org/licenses/gpl-3.0.txt)
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-# See https://docs.ansible.com/ansible/latest/dev_guide/collections_galaxy_meta.html
+# See https://docs.ansible.com/projects/ansible/latest/dev_guide/collections_galaxy_meta.html
 
 namespace: community
 name: hrobot
@@ -23,7 +23,7 @@ tags:
   - failoverip
   - firewall
 repository: https://github.com/ansible-collections/community.hrobot
-documentation: https://docs.ansible.com/ansible/devel/collections/community/hrobot/
+documentation: https://docs.ansible.com/projects/ansible/latest/collections/community/hrobot/
 homepage: https://github.com/ansible-collections/community.hrobot
 issues: https://github.com/ansible-collections/community.hrobot/issues
 build_ignore:
